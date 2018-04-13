@@ -7,13 +7,13 @@
 - Insert the next code in the `connection.php` file.
 ```
 $data = array(
-    host => "host",
-    user => "user",
-    password => "password",
-    database => "cyg"
+    'host' => "host",
+    'user' => "user",
+    'password' => "password",
+    'database' => "cyg"
 );
 
-$ser_con = mysqli_connect(data['host'], data['user'], data['password'], data['database']);
+$ser_con = mysqli_connect($data['host'], $data['user'], $data['password'], $data['database']);
 
 unset($data);
 ```
